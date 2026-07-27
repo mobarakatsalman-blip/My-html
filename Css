@@ -1,0 +1,55 @@
+body {
+  background-color: beige;
+}
+
+h1 {
+  color: black;
+  border: 6px solid cadetblue;
+  background-color: cadetblue;
+}
+
+h3 {
+  color: cornflowerblue;
+}
+
+p {
+  color: gray;
+}
+
+.mo, .age, .play {
+  color: darkgreen;
+}
+
+ol {
+  color: coral;
+}
+
+ul {
+  color: rebeccapurple;
+}
+
+hr {
+  color: brown;
+}
+
+.z {
+  color: lightskyblue;
+}
+
+.text, .num {
+  background-color: darkgray;
+}
+
+.enter:hover {
+  background-color: bisque;
+  transition: 2s;
+}
+
+.ok:hover {
+  background-color: burlywood;
+  transition: 1s cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+
+h6 {
+  color: red;
+}
